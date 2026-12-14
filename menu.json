@@ -4,43 +4,6 @@
  "guestRecipes": true,
  "dishes": [
   {
-   "id": "s-vodka",
-   "cat": "meal",
-   "name": "Rigatoni alla Vodka",
-   "serves": "4",
-   "time": "30 min",
-   "tags": [
-    "pasta",
-    "vegetarian",
-    "weeknight",
-    "creamy"
-   ],
-   "ingredients": [
-    "1 lb rigatoni",
-    "3 tbsp unsalted butter",
-    "1 shallot, minced",
-    "2 garlic cloves, minced",
-    "¼ cup double-concentrated tomato paste",
-    "½ tsp chili flakes",
-    "¼ cup vodka",
-    "¾ cup heavy cream",
-    "½ cup grated Parmigiano, plus more to serve",
-    "Kosher salt"
-   ],
-   "steps": [
-    "Boil the rigatoni in well-salted water until 2 minutes shy of al dente. Save 1 cup pasta water.",
-    "Melt the butter, then soften the shallot and garlic for 3 minutes.",
-    "Add the tomato paste and chili and cook, stirring, until it darkens to brick red.",
-    "Pour in the vodka and let it bubble off, about 1 minute. Stir in the cream.",
-    "Add the pasta, cheese and a splash of pasta water. Toss until glossy and clinging."
-   ],
-   "notes": "",
-   "sample": true,
-   "art": {
-    "hue": 8
-   }
-  },
-  {
    "id": "s-olive",
    "cat": "dessert",
    "name": "Olive Oil Cake",
@@ -995,5 +958,5 @@
    }
   }
  ],
- "updatedAt": 1797216168227
+ "updatedAt": 1797216190154
 }
