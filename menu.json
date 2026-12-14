@@ -873,6 +873,10 @@
    "notes": "评论区普遍说确实香。油偏多是主要吐槽点，想减油可以试微波炉版：少量油加葱段，中火叮 1.5 分钟起步，每次加 30 秒，出葱油后拌入酱油和面，味道也不错。",
    "art": {
     "hue": 90
+   },
+   "image": {
+    "kind": "photo",
+    "src": "images/m-scallionnoodles-mxmnd9z1.jpg"
    }
   },
   {
@@ -910,8 +914,12 @@
    "notes": "灵魂就是最后那勺冒青烟的滚油。胡椒粉可以多放，更提香；也可以把胡椒粉留到最后，和蒜末葱绿一起浇热油，香气层次更好。",
    "art": {
     "hue": 25
+   },
+   "image": {
+    "kind": "photo",
+    "src": "images/m-eelstirfry-mxmnd9z1.jpg"
    }
   }
  ],
- "updatedAt": 1797214719709
+ "updatedAt": 1797214936961
 }
